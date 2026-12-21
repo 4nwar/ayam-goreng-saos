@@ -41,3 +41,4 @@ No server required. Works completely offline.
 
 The answer key (`answers.js`) contains community-verified answers based on official AWS documentation and exam reports. For multi-answer questions, all required answers must be selected to receive credit.
 # saa-exam
+# ayam-goreng-saos
